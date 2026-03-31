@@ -1,0 +1,15 @@
+# Ignoruj súbor s tajnými kľúčmi (NAJDÔLEŽITEJŠIE!)
+.env
+
+# Ignoruj virtuálne prostredie (nechceme posielať tisíce súborov knižníc)
+venv/
+.venv/
+env/
+
+# Ignoruj vyrovnávaciu pamäť Pythonu
+__pycache__/
+*.pyc
+
+# Ignoruj nastavenia editora (voliteľné)
+.vscode/
+.idea/
